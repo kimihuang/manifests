@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="openembedded"
+          fetch="https://git.openembedded.org" />
+
+  <remote name="yocto"
+          fetch="https://git.yoctoproject.org" />
+
+  <remote name="github"
+          fetch="git@github.com:kimihuang" />
+
+  <default remote="openembedded"
+           revision="master"
+           sync-j="4" />
+
+  <!-- Yocto / OpenEmbedded core repositories -->
+  <project name="bitbake"
+           path="layers/bitbake"
+           remote="openembedded"
+           revision="e016540115bd6295ba2d6b28be00723949b16562" />
+
+  <project name="openembedded-core"
+           path="layers/openembedded-core"
+           remote="openembedded"
+           revision="5247d0d8862c3402ac061fede5844da4d5c4be4c" />
+
+  <project name="meta-yocto"
+           path="layers/meta-yocto"
+           remote="yocto"
+           revision="dd6c2950bb507f8c311bd82410a032ed6eb38063" />
+
+  <!-- Main quantum_yocto project repository -->
+  <project name="quantum_yocto.git"
+           path="."
+           remote="github"
+           revision="main" />
+
+  <!-- Custom Yocto BSP layer -->
+  <project name="yocto-mybsp.git"
+           path="layers/meta-quantum"
+           remote="github"
+           revision="main" />
+
+</manifest>
