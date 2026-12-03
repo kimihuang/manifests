@@ -7,7 +7,7 @@
   <remote name="yocto"
           fetch="https://git.yoctoproject.org" />
 
-  <remote name="github"
+  <remote name="origin"
           fetch="git@github.com:kimihuang" />
 
   <default remote="openembedded"
@@ -33,13 +33,13 @@
   <!-- Main quantum_yocto project repository -->
   <project name="quantum_yocto.git"
            path="."
-           remote="github"
+           remote="origin"
            revision="main" />
 
   <!-- Custom Yocto BSP layer -->
   <project name="yocto-mybsp.git"
            path="layers/meta-quantum"
-           remote="github"
+           remote="origin"
            revision="main" />
 
 </manifest>
