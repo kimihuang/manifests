@@ -23,6 +23,6 @@
   <project name="quantum_yocto.git" path="." remote="origin" revision="main" />
 
   <!-- Custom Yocto BSP layer -->
-  <project name="yocto-mybsp.git" path="layers/meta-quantum" remote="origin" revision="main" />
+  <project name="yocto-mybsp.git" path="quantum_layers/meta-quantum" remote="origin" revision="main" />
 
 </manifest>
