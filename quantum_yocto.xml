@@ -29,4 +29,6 @@
        Pushed to GitHub as yocto-kernel-cache; repo sync uses this project name. -->
   <project name="yocto-kernel-cache" path="quantum_layers/meta-kernel-cache" remote="origin" revision="quantum-6.1" />
 
+  <project name="packages.git" path="src/packages" remote="origin" revision="main" />
+
 </manifest>
