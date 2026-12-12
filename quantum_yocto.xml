@@ -33,4 +33,6 @@
 
   <project name="linux_modules.git" path="src/modules" remote="origin" revision="main" />
 
+  <project name="spec_research.git" path="docs" remote="origin" revision="main" />
+
 </manifest>
